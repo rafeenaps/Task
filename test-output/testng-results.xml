@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-25T15:22:02 IST" name="Default suite" finished-at="2026-11-25T15:22:56 IST" duration-ms="54043">
+    <groups>
+    </groups>
+    <test started-at="2026-11-25T15:22:02 IST" name="Default test" finished-at="2026-11-25T15:22:56 IST" duration-ms="54043">
+      <class name="testpkg.CreateaccntTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkg.CreateaccntTest@1ab3a8c8]" started-at="2026-11-25T15:22:02 IST" name="setUp" finished-at="2026-11-25T15:22:52 IST" duration-ms="50064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreate()[pri:0, instance:testpkg.CreateaccntTest@1ab3a8c8]" started-at="2026-11-25T15:22:52 IST" name="testCreate" finished-at="2026-11-25T15:22:56 IST" duration-ms="3873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreate -->
+      </class> <!-- testpkg.CreateaccntTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
